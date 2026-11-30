@@ -4,7 +4,7 @@
 //  Description :   Prints '#' at odd positions and '*' at even positions
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025   
-//  Input :         6 
+//  Input :         6    
 //  Output :        #   *   #   *   #   *  
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////
