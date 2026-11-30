@@ -2,7 +2,7 @@
 //
 //  File name :     Program152.cpp
 //  Description :   Prints * pattern based on input
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley  
 //  Date :          18/11/2025
 //  Input :         5 
 //  Output :        * * * * *  
