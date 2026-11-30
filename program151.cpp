@@ -5,7 +5,7 @@ void Display()
 {
     cout<<"Inside display\n";
 }  
-
+    
 int main()
 {
     Display();
