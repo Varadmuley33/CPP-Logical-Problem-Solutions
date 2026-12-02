@@ -4,7 +4,7 @@
 //  Description :   Prints bordered diagonal pattern using '$' and '*' for square matrix
 //  Author :        Varad Nitin Muley   
 //  Date :          18/11/2025
-//  Input :         6
+//  Input :         6  
 //  Output :        
 //           
 ////////////////////////////////////////////////////////////////////////////////////////////////
