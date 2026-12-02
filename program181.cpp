@@ -4,7 +4,7 @@
 //  Description :   Prints repeating lowercase alphabets using inner loop initialization
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025
-//  Input :         6
+//  Input :         6   
 //  Output :        
 //         
 ////////////////////////////////////////////////////////////////////////////////////////////////
