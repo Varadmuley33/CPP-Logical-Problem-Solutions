@@ -1,6 +1,6 @@
 ////////////////////////////////////////////////////////////////////////////////////////////////
 //   
-//  File name :     Program51.cpp
+//  File name :     Program51.cpp   
 //  Description :   Extracts digits of a predefined number one by one
 //                  using modulus and division operations.
 //  Author :        Varad Nitin Muley
