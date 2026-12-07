@@ -3,7 +3,7 @@
 //  File name :     Program43.cpp  
 //  Description :   Checks whether the first number is completely divisible
 //                  by the second number using modulus operator.
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley  
 //  Date :          21/11/2025
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////
