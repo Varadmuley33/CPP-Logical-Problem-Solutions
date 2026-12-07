@@ -3,7 +3,7 @@
 //  File name :     Program48.cpp   
 //  Description :   Accepts a number from the user (handles negative input)
 //                  and displays all its factors using a loop.
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley   
 //  Date :          21/11/2025
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////
