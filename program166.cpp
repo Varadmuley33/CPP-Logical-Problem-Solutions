@@ -2,7 +2,7 @@
 //
 //  File name :     Program166.cpp
 //  Description :   Prints column-wise increasing numbers pattern for each row
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley   
 //  Date :          18/11/2025
 //  Input :         iRow = 4, iCol = 4
 //  Output :        1 2 3 4
