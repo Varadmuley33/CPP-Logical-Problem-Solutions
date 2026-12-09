@@ -3,7 +3,7 @@
 //  File name :     Program21.cpp
 //  Description :   Demonstrates best approach for modular programming by
 //                  defining a separate function and calling it through
-//                  an object-like structure in C.
+//                  an object-like structure in C.   
 //  Author :        Varad Nitin Muley   
 //  Date :          18/11/2025   
 //
