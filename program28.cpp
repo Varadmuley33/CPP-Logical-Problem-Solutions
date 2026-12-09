@@ -4,7 +4,7 @@
 //  Description :   Displays numbers from 1 to 5 sequentially using a
 //                  simple function in C.
 //  Author :        Varad Nitin Muley  
-//  Date :          18/11/2025
+//  Date :          18/11/2025  
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////
 
