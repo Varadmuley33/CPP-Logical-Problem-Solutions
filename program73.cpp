@@ -3,7 +3,7 @@
 //  File name :     Program73.cpp
 //  Description :   Displays all factors of a user-entered number using
 //                  an iterative loop up to half of the number
-//                  (original logic kept unchanged).
+//                  (original logic kept unchanged).   
 //  Author :        Varad Nitin Muley
 //  Date :          23/11/2025
 //   
