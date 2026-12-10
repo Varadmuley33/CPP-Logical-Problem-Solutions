@@ -3,7 +3,7 @@
 //  File name :     Program77.cpp
 //  Description :   Demonstrates object-oriented programming by defining
 //                  a class that displays all factors of a user-entered
-//                  number using an iterative approach.
+//                  number using an iterative approach.   
 //                  Original logic and structure are preserved.
 //  Author :        Varad Nitin Muley
 //  Date :          23/11/2025
