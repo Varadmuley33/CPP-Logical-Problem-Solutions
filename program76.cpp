@@ -2,7 +2,7 @@
 //
 //  File name :     Program76.cpp
 //  Description :   Displays all factors of a user-entered number using
-//                  an iterative loop up to half of the number.
+//                  an iterative loop up to half of the number.   
 //                  Original logic and flow are preserved.
 //  Author :        Varad Nitin Muley
 //  Date :          23/11/2025   
