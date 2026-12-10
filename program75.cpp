@@ -1,7 +1,7 @@
 ////////////////////////////////////////////////////////////////////////////////////////////////
 //
 //  File name :     Program75.cpp
-//  Description :   Displays all factors of a user-entered number using
+//  Description :   Displays all factors of a user-entered number using   
 //                  an iterative loop up to half of the number.
 //                  Original logic and flow are preserved.
 //  Author :        Varad Nitin Muley
