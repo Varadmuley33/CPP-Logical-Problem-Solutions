@@ -2,7 +2,7 @@
 //
 //  File name :     Program30.cpp
 //  Description :   Demonstrates displaying numbers from 1 to 5 using
-//                  a while loop inside a function in C.
+//                  a while loop inside a function in C.   
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025   
 //
