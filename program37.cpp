@@ -2,7 +2,7 @@
 //
 //  File name :     Program37.cpp
 //  Description :   Displays numbers from 1 to user-entered frequency
-//                  using a for loop inside a function in C++.
+//                  using a for loop inside a function in C++.  
 //  Author :        Varad Nitin Muley
 //  Date :          20/11/2025   
 //
