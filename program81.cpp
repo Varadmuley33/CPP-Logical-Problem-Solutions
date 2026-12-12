@@ -3,7 +3,7 @@
 //  File name :     Program81.cpp
 //  Description :   Demonstrates object-oriented programming by defining
 //                  a class that checks whether a user-entered number
-//                  is a perfect number or not.
+//                  is a perfect number or not.   
 //                  Negative input handling is preserved as per original logic.
 //  Author :        Varad Nitin Muley   
 //  Date :          23/11/2025
