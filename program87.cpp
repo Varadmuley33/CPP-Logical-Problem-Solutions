@@ -3,7 +3,7 @@
 //  File name :     Program87.cpp
 //  Description :   Demonstrates object-oriented programming by defining   
 //                  a class that calculates the factorial of a
-//                  user-entered number.
+//                  user-entered number.   
 //                  Handles negative input by converting it to positive
 //                  before performing the factorial calculation.
 //  Author :        Varad Nitin Muley
