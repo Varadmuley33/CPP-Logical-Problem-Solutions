@@ -3,7 +3,7 @@
 //  File name :     Program85.cpp
 //  Description :   Demonstrates object-oriented programming by defining
 //                  a class that checks whether a user-entered number
-//                  is a perfect number or not.
+//                  is a perfect number or not.   
 //                  Uses a reverse loop approach to evaluate factors
 //                  starting from half of the number.   
 //  Author :        Varad Nitin Muley
