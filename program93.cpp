@@ -3,7 +3,7 @@
 //  File name :     Program93.cpp
 //  Description :   Displays array elements on screen using
 //                  iterative approach.
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley   
 //  Date :          18/11/2025
 //
 //////////////////////////////////////////////////////////////////////////////////////
