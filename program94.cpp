@@ -4,7 +4,7 @@
 //  Description :   Displays array elements on screen using
 //                  iterative approach by passing array to a class method.
 //  Input :         Integer
-//  Output :        Integer
+//  Output :        Integer   
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025
 //
