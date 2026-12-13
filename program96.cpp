@@ -2,7 +2,7 @@
 //
 //  File name :     Program96.cpp
 //  Description :   Demonstrates member-by-member initialization
-//                  of an array and displays its elements.
+//                  of an array and displays its elements.   
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025
 //
