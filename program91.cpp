@@ -4,7 +4,7 @@
 //  Description :   Demonstrates object-oriented programming by defining
 //                  a class that calculates the sum of digits of a
 //                  user-entered number.
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley  
 //  Date :          18/11/2025
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////
