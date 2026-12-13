@@ -2,7 +2,7 @@
 //
 //  File name :     Program97.cpp
 //  Description :   Demonstrates separation of logic by creating
-//                  a separate class function to display array elements.
+//                  a separate class function to display array elements.   
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025
 //
