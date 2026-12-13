@@ -1,7 +1,7 @@
 ////////////////////////////////////////////////////////////////////////////////////////////////
 //
 //  File name :     Program92.cpp
-//  Description :   Displays array elements on screen using
+//  Description :   Displays array elements on screen using   
 //                  built-in size calculation.
 //  Author :        Varad Nitin Muley
 //  Date :          18/11/2025
