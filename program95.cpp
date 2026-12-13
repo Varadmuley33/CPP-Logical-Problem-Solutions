@@ -2,7 +2,7 @@
 //
 //  File name :     Program95.cpp
 //  Description :   Takes input of array dynamically and
-//                  displays its elements on screen.
+//                  displays its elements on screen.   
 //  Input :         Integer
 //  Output :        Integer
 //  Author :        Varad Nitin Muley
