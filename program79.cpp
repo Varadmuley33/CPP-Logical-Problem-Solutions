@@ -4,7 +4,7 @@
 //  Description :   Demonstrates object-oriented programming by defining
 //                  a class that checks whether a user-entered number
 //                  is a perfect number or not.
-//                  Original logic and flow are preserved.
+//                  Original logic and flow are preserved.   
 //  Author :        Varad Nitin Muley
 //  Date :          23/11/2025   
 //
