@@ -2,7 +2,7 @@
 //
 //  File name :     Program3.cpp
 //  Description :   Demonstrates a simple C++ class with a method.
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley  
 //  Date :          21/11/2025
 //
 ////////////////////////////////////////////////////////////////////////////////////////////////
