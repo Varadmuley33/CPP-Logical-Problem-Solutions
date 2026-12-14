@@ -3,7 +3,7 @@
 //  File name :     Program78.cpp
 //  Description :   Demonstrates object-oriented programming by defining
 //                  a class that displays all factors of a user-entered
-//                  number using an iterative approach.
+//                  number using an iterative approach.   
 //                  Object cleanup remarks from Java are documented
 //                  appropriately for C++.  
 //  Author :        Varad Nitin Muley
