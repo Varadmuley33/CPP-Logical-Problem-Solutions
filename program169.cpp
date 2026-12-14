@@ -2,7 +2,7 @@
 //
 //  File name :     Program169.cpp
 //  Description :   Prints alternating rows of '*' and row number pattern
-//  Author :        Varad Nitin Muley
+//  Author :        Varad Nitin Muley   
 //  Date :          18/11/2025
 //  Input :         iRow = 4, iCol = 4
 //  Output :        * * * *
